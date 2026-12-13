@@ -94,3 +94,42 @@ The application uses MongoDB to store expense records.
 ---
 
 Developed as a full-stack development project.
+
+## Application Screenshots
+
+### Expense Management Dashboard
+
+
+![Expense Management Dashboard](screenshot/dashboard.png)
+
+## Application Architecture
+
+The application follows a client-server architecture using the MERN stack.
+
+1. **React.js (Frontend):** Provides the user interface and handles user interactions.
+2. **Node.js and Express.js (Backend):** Handle HTTP requests and provide RESTful APIs for expense operations.
+3. **Mongoose:** Connects the backend to MongoDB and manages expense data through schemas and models.
+4. **MongoDB (Database):** Stores expense records persistently.
+
+### Application Workflow
+
+1. Users interact with the React frontend.
+2. React sends HTTP requests to the Express.js REST APIs.
+3. Express.js processes requests and uses Mongoose to communicate with MongoDB.
+4. MongoDB stores or retrieves expense records.
+5. The backend returns responses to React, which updates the interface.
+
+## Known Limitations
+
+- The application does not currently include user authentication.
+- The application is configured to use a local MongoDB database.
+- Public deployment has not yet been completed.
+- Automated testing has not been implemented; major CRUD workflows and API validations were tested manually.
+
+## AI Development Tool Experience
+
+The assessment recommended using the Code0 VS Code extension during development.
+
+I attempted to install and initialize Code0, but the extension did not complete initialization successfully. Therefore, I could not use it for actual code generation, debugging, refactoring, or testing activities.
+
+The application was developed and tested through hands-on implementation and independent verification. I have not claimed any Code0-assisted development activities that I could not verify.
